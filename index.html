@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Pixel Reveal</title>
+    <script type="module" crossorigin src="./game.js"></script>
+    <link rel="modulepreload" crossorigin href="./lang.js">
+    <link rel="stylesheet" crossorigin href="./game.css">
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <button id="lang-btn" type="button" class="lang-btn" aria-label="Ganti bahasa">ID | EN</button>
+        <h1>🎨 Pixel Reveal</h1>
+        <p class="subtitle" id="subtitle">Teka-teki gambar baru setiap hari — isi kotaknya, ungkap gambar pikselnya.</p>
+        <div class="meta">
+          <span id="puzzle-date">—</span>
+          <span id="puzzle-size">—</span>
+          <span id="streak">🔥 0</span>
+          <span id="timer">0:00</span>
+          <span id="progress">⬛ 0/0</span>
+        </div>
+      </header>
+
+      <div class="mission" id="mission">🎯 <strong>Misi:</strong> ungkap gambar tersembunyi hari ini —
+      isi kotak sesuai petunjuk angka!</div>
+
+      <p id="status" class="status" aria-live="polite"></p>
+
+      <div id="board" class="board" aria-label="Papan nonogram"></div>
+
+      <div class="toolbar">
+        <button id="mode-btn" type="button">✏️ Isi</button>
+        <button id="hint-btn" type="button">💡 3 Petunjuk</button>
+        <button id="reset-btn" type="button">↻ Ulang</button>
+      </div>
+
+      <section id="result" class="result" hidden></section>
+
+      <footer>
+        <p class="tiny" id="howto">Cara main: angka = jumlah kotak terisi berdampingan di
+        baris/kolom itu, berurutan. Cocokkan semua petunjuk dan gambarnya muncul.
+        Satu teka-teki per hari — semua orang dapat yang sama.</p>
+      </footer>
+    </main>
+  </body>
+</html>
